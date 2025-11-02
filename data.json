@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "demo@medisync.test",
+      "password_hash": "$2a$10$YZaPF7Y40cP56BniXYXPYu0SAsiIqov5dzQ4ZvJlFgX4xqNqNnrh6",
+      "name": "Demo Admin"
+    }
+  ],
+  "appointments": [],
+  "nextIds": {
+    "users": 2,
+    "appointments": 1
+  }
+}

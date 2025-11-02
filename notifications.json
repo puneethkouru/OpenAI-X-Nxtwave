@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-11-01T16:23:33.231Z",
+    "type": "email",
+    "to": "your_verified_email@example.com",
+    "subject": "Test Email",
+    "text": "This is a MediSync test email!",
+    "success": true
+  },
+  {
+    "timestamp": "2025-11-01T16:23:33.917Z",
+    "type": "email",
+    "to": "your_verified_email@example.com",
+    "subject": "Test Email",
+    "text": "This is a MediSync test email!",
+    "success": true
+  }
+]
